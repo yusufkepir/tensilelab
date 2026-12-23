@@ -1,0 +1,29 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "tensilelab"
+version = "0.1.0"
+description = "Open-source Python library and CLI for ASTM D3039 / ASTM E8 / ISO 527 tensile stress-strain analysis (Young's modulus, 0.2% offset yield strength, UTS, toughness, and Mean +/- SD plots)."
+readme = "README.md"
+license = { file = "LICENSE" }
+authors = [{ name = "Yusuf Kepir", email = "yusufkepir@hotmail.com" }]
+requires-python = ">=3.10"
+dependencies = [
+    "numpy>=1.24",
+    "matplotlib>=3.7",
+]
+keywords = [
+    "tensile-testing",
+    "stress-strain",
+    "materials-science",
+    "mechanical-engineering",
+    "astm-d3039",
+    "astm-e8",
+    "iso-527",
+    "youngs-modulus",
+]
+
+[project.scripts]
+tensilelab = "tensilelab.cli:main"

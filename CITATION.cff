@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+message: "If you use tensilelab in your research, please cite it as below."
+title: "tensilelab: Reproducible Tensile Stress-Strain Analysis for ASTM D3039 / E8 / ISO 527"
+version: "0.1.0"
+date-released: "2026-12-23"
+license: MIT
+authors:
+  - family-names: "Kepir"
+    given-names: "Yusuf"
+repository-code: "https://github.com/yusufkepir/tensilelab"
+keywords:
+  - tensile testing
+  - stress-strain curve
+  - Young's modulus
+  - yield strength
+  - ASTM D3039
+  - ISO 527
