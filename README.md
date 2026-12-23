@@ -1,5 +1,6 @@
 # tensilelab — Automated Tensile Stress–Strain Curve Analyzer
 
+[![PyPI](https://img.shields.io/pypi/v/tensilelab.svg)](https://pypi.org/project/tensilelab/)
 [![CI](https://github.com/yusufkepir/tensilelab/actions/workflows/ci.yml/badge.svg)](https://github.com/yusufkepir/tensilelab/actions/workflows/ci.yml)
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
 [![Python 3.10+](https://img.shields.io/badge/Python-3.10%2B-3776AB.svg)](https://www.python.org/)
@@ -21,7 +22,15 @@ When you pull a metal, plastic, or composite bar in a lab machine until it break
 
 ## Easy Setup Guide (Step-by-Step)
 
-### Option A: Traditional Setup (3 Simple Commands)
+### Option A: Traditional Setup (1 Command via PyPI, or Clone from GitHub)
+
+**Fastest way (PyPI):**
+```bash
+pip install tensilelab
+tensilelab analyze my_specimen.csv --out my_results
+```
+
+**Or clone with the 3 included Aluminum 6061-T6 test specimens (`examples/`):**
 
 1. **Install Python 3.10+** from [python.org](https://www.python.org/downloads/) *(on Windows, check **"Add Python to PATH"**)*.
 2. **Open your terminal** and run:
